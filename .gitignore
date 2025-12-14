@@ -1,0 +1,61 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# Environment + secrets
+.env
+*.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+.scraping-env/  # in your case, from the screenshot
+
+# Output, logs, and data
+output/
+/output
+*.log
+*.csv
+*.json
+*.sqlite3
+
+# Jupyter notebooks (optional)
+.ipynb_checkpoints/
+
+# VSCode and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+*.pid
+*.pidfile
+*.sock
+*.tar
+*.gz
+*.img
+*.bak
+
+# Docker-related cache
+**/.dockerignore
+docker-compose.override.yml
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# pytest
+.cache/
+.pytest_cache/
+
+# MyPy / coverage / test outputs
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
